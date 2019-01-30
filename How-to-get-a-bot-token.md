@@ -1,6 +1,6 @@
 1. Navigate to your [Application Page](https://discordapp.com/developers/applications)
 2. Select New application 
-![xd](https://imgur.com/mDrZBdB)
+![](https://imgur.com/mDrZBdB)
 3. Choose a name (this won't be the bot's name)
 4. Go to the Bot tab and select Add Bot ![](https://imgur.com/T0KgBSB)
 5. Click Yes, do it! ![](https://imgur.com/gNueQtM)
