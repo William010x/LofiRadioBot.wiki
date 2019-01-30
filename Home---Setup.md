@@ -7,7 +7,7 @@ Install Eclipse\
 Download the latest version of this bot
 
 ## Config:
-Open the config file and replace ENTER_TOKEN_HERE and ENTER_OWNER_ID_HERE with your token and owner's ID. (Check How to get a bot token and How to get owner ID if you don't know how to find these values)
+Open the config file and replace ENTER_TOKEN_HERE and ENTER_OWNER_ID_HERE with your token and owner's ID. (Check ![How to get a bot token](https://github.com/William010x/JavaBot/wiki/How-to-get-a-bot-token) and How to get owner ID if you don't know how to find these values)
 
 ## Add the bot to a server:
 
