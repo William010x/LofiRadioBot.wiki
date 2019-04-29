@@ -10,7 +10,7 @@ Go to where you extracted JavaBot, then go into the data folder and open the `co
 (you can change the bot's prefix command if you want as well)
 
 ## Add the bot to a server:
-[Add the bot to a server]()
+[Add the bot to a server](https://github.com/William010x/JavaBot/wiki/Add-the-bot-to-a-server)
 
 ## Run the bot:
 There are 2 ways to run the bot (replace the X with the version number that you downloaded):
