@@ -17,6 +17,7 @@ Go to where you extracted JavaBot, then go into the data folder and open the `co
 There are 2 ways to run the bot:
 1. In the command line, navigate to the directory with the .jar file and run `java -jar JavaBotX.X.jar` 
 2. Alternatively, you can just double-click the JavaBotX.X.jar file
+
 (replace the X with the version number that you downloaded)
 It is recommended to run it from the command line, to see error messages and to make it easier to stop the bot.
 
