@@ -6,7 +6,7 @@ Download and extract the [latest version of this bot](https://github.com/William
 ## Config:
 Go to where you extracted JavaBot, then go into the data folder and open the `config.txt` file. Replace ENTER_TOKEN_HERE and ENTER_OWNER_ID_HERE with your token and owner's ID, then save the file. (Check [How to get a bot token](https://github.com/William010x/JavaBot/wiki/How-to-get-a-bot-token) and [How to get owner ID](https://github.com/William010x/JavaBot/wiki/How-to-get-owner-ID) if you don't know how to find these values)\
 ![](https://i.imgur.com/KW2K31t.png)
-![](https://i.imgur.com/WS01R0D.png)
+![](https://i.imgur.com/WS01R0D.png)\
 (you can change the bot's prefix command if you want as well)
 
 ## Add the bot to a server:
