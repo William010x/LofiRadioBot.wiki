@@ -5,4 +5,5 @@
 4. Click Copy to copy the OAuth2 URL to your clipboard
 5. Paste the link into your browser
 6. Select a server from the drop-down menu and then click Authorize. You must have the Manage Server permission to add a bot to a server
+
 ![](https://i.imgur.com/mFDya7C.png)
