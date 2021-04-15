@@ -2,6 +2,8 @@
 
 ### JavaBot is a basic, multi-purpose Discord bot made using Java Discord API.
 
+![](https://i.imgur.com/B6WrfPe.png)
+
 # Features/Commands
 ![List of commands](https://i.imgur.com/kHVReXK.png)
 
