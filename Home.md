@@ -1,4 +1,4 @@
-### Welcome to the JavaBot wiki!
+### Welcome to the Lofi Radio Bot wiki!
 # [Lofi Radio Bot](https://github.com/William010x/JavaBot/wiki)
 
 Lofi Radio Bot is a multi-purpose Discord bot to play music and moderate your server. Supports Soundcloud, YouTube, Spotify, Twitch, Vimeo, Bandcamp and HTTP URLs with volume control and other DJ features.
