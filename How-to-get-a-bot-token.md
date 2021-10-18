@@ -15,4 +15,4 @@
 8. Select the Copy Button under TOKEN to copy your bot's token to your clipboard\
 ![](https://i.imgur.com/Ty2pgtO.png)
 
-9. Paste this token into the config.txt file (go to where you downloaded JavaBot, go into the data folder, replace ENTER_TOKEN_HERE with the token) 
+9. Paste this token into the config.txt file (go to where you downloaded LofiRadioBot, go into the data folder, replace ENTER_TOKEN_HERE with the token) 
